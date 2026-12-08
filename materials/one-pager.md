@@ -15,4 +15,4 @@
 
 **What I want from you.** One honest answer: does anything here connect to what you're doing? Or is there a gap you can see that I can't? Either is useful — that's the whole ask.
 
-*Emanuel Silva · personal project · prototype, not a service · AMBER by design*
+*cyberdudeuk · personal project · prototype, not a service · AMBER by design*
