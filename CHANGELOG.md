@@ -4,6 +4,10 @@ All notable changes to the artefact. Mirrors Section 13 (Release history) of
 `docs/programme-authority.html`, which remains the source of truth. Defects
 found during verification are named, never quietly fixed.
 
+## Unreleased — 2026-12-15
+
+**D-CI-01**: two Dependabot updates (globals #37 and Playwright #36) were merged one after the other on 14 December. The second merge left both versions of each line in `package.json` and `package-lock.json`, with no comma between them. Neither file was valid JSON, so `npm ci` stopped and the check workflow failed. Each file now lists globals 17.15.0 and Playwright ^1.65.2 once.
+
 ## Unreleased — 2026-11-20
 
 **D-PRIV-01**: the Knowledge Map (`kmap/knowledge-map.html`, published on the site) showed a personal work email address as a link and a copy button, and named the owner's team. This broke the owner's rules that contact is by contact form only and that the team is never named.
